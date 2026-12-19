@@ -38,17 +38,21 @@ I worked on programming the movement of the sand table, controlling the stepper 
 
 ## Project Photos
 
+
+## Project Photos
+
 ### Final Drawing Result
-![Final Drawing Result](Final%20Drawing%20Result.PNG)
+![Final Drawing Result](Final%20Drawing%20Result.png)
 
 ### Table Assembly
-![Table Assembly](Table%20Assembly.PNG)
+![Table Assembly](Table%20Assembly.png)
 
 ### XY Motion System
-![XY Motion System](XY%20Motion%20System.PNG)
+![XY Motion System](XY%20Motion%20System.png)
 
 ### Electronics and Wiring
-![Electronics and Wiring](Electronics%20and%20Wiring.PNG)
+![Electronics and Wiring](Electronics%20and%20Wiring.png)
+
 
 ## What I Learned
 
