@@ -1,4 +1,4 @@
-# Smart Sand Table — Robotics & Automation
+# Smart Sand Table - Robotics & Automation
 
 **Raspberry Pi | Python | OpenCV | Stepper Motors | Motion Control**
 
@@ -41,17 +41,6 @@ I worked on programming the movement of the sand table, controlling the stepper 
 
 ## Project Photos
 
-### Final Drawing Result
-![Final Drawing Result](Final%20Drawing%20Result.png)
-
-### Table Assembly
-![Table Assembly](Table%20Assembly.png)
-
-### XY Motion System
-![XY Motion System](XY%20Motion%20System.png)
-
-### Electronics and Wiring
-![Electronics and Wiring](Electronics%20and%20Wiring.png)
 
 
 ## What I Learned
