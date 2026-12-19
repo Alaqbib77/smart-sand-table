@@ -39,16 +39,16 @@ I worked on programming the movement of the sand table, controlling the stepper 
 ## Project Photos
 
 ### Final Drawing Result
-![Final Drawing Result](Final%20Drawing%20Result.HEIC)
+![Final Drawing Result](Final%20Drawing%20Result.PNG)
 
 ### Table Assembly
-![Table Assembly](Table%20Assembly.HEIC)
+![Table Assembly](Table%20Assembly.PNG)
 
 ### XY Motion System
-![XY Motion System](XY%20Motion%20System.HEIC)
+![XY Motion System](XY%20Motion%20System.PNG)
 
 ### Electronics and Wiring
-![Electronics and Wiring](Electronics%20and%20Wiring.HEIC)
+![Electronics and Wiring](Electronics%20and%20Wiring.PNG)
 
 ## What I Learned
 
